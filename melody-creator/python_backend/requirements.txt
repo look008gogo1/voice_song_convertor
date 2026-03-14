@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+librosa
+numpy
+mido
+pydub
+sounddevice
+soundfile
+python-multipart

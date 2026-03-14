@@ -1,0 +1,45 @@
+# Dependencies
+**/node_modules/
+**/myenv/
+
+# Build outputs
+**/target/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Audio files
+*.wav
+*.mp3
+*.mid
+*.midi
+
+# Demo files
+*.demo.json
+
+# Local config
+.claude/
+
+# Documents
+*.docx
+*.doc
