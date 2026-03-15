@@ -1,45 +1,70 @@
-# Dependencies
-**/node_modules/
-**/myenv/
-
-# Build outputs
-**/target/
+# =========================
+# Node / Frontend
+# =========================
+node_modules/
 dist/
 build/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 
+# =========================
+# Rust / Tauri
+# =========================
+src-tauri/target/
+src-tauri/**/*.rs.bk
+*.pdb
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*$py.class
+.Python
+# virtual environments
+venv/
+env/
+myenv/
+.python-version
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
 # IDE
+# =========================
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# OS
-.DS_Store
-Thumbs.db
+# =========================
+# Build output
+# =========================
+dist/
+build/
 
-# Logs
-*.log
-npm-debug.log*
+# =========================
+# Tauri bundle
+# =========================
+src-tauri/target/release/bundle/
 
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
+# =========================
+# Python backend cache
+# =========================
+python_backend/__pycache__/
+python_backend/myenv/
 
-# Audio files
-*.wav
-*.mp3
-*.mid
-*.midi
-
-# Demo files
-*.demo.json
-
-# Local config
-.claude/
-
-# Documents
-*.docx
-*.doc
+# =========================
+# Claude local config
+# =========================
+.claude/settings.local.json
